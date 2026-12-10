@@ -5,7 +5,7 @@ Clean 16MB SPI flash dump for the **ZTE ZXHN F601 (Hardware V7.0)** — **Türk 
 ## Dump Details
 - **File:** `ZTE_F601_V7.0_TT_mtd0_full_clean.bin`
 - **Size:** 16 MB (16,384 KB)
-- **ISP / Variant:** Türk Telekom (Turkey)
+- **ISP / Variant:** Türk Telekom (Türkiye)
 - **Software Version:** `V7.0.10P1N37`
 - **MTD Layout:**
   - `mtd1` (512 KB): Bootloader (`u-boot`)
